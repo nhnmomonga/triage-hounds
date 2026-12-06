@@ -7,14 +7,14 @@ A personal lab by **Haruna Nishiwaki**（西脇 はるな）, a QA / security en
 
 In an era when scanners and AI agents do the work, this lab builds working tools and evaluation data around a practical question: how do we trust an automated judgment, how do we verify it, and how do we investigate when something goes wrong?
 
-This is a designed lab, not a shipped product. As of 6 December 2026 (Asia/Tokyo), the evaluation code, demo, and measured reports are not public yet. This README does not invent them.
+This is a designed lab, not a shipped product. Results and code will be published as they are ready.
 
 ## The three works
 
 One lab, one story — not three disconnected demos.
 
 1. **LLM triage evaluation pipeline for vulnerability findings** (the calling card)  
-   Design complete. PoC experiment design is ready. Execution is waiting on external API key setup.  
+   Design complete. PoC in preparation.  
    Nuclei / ZAP findings are normalized, an LLM proposes action / likely false positive / insufficient information (return to a human), and results are scored against human labels. The primary metric is **critical miss rate** (serious true positives treated as false positives) — not agreement rate. Playwright reproduction is a **v2 roadmap** item, not a v1 feature.
 
 2. **Forensic / IR audit tool for AI agents** (the flagship)  
@@ -39,7 +39,7 @@ Claims such as “tamper-proof” or “exhaustive” will be written only with 
 
 ## Planned stack
 
-Python, JSON / JSONL, SQLite, Nuclei, ZAP, Playwright (Work 1 v2 and the Work 2 extension), and Z3. Model comparison is designed around Sakura AI Engine preview models (`GLM-5.3-Flash`, `DeepSeek-V4.1-Flash-1017`) and Gemini for a small set of harder cases. The plan is to include Grok as one of the models compared in the Work 1 triage evaluation.
+Python, JSON / JSONL, SQLite, Nuclei, ZAP, Playwright (Work 1 v2 and the Work 2 extension), and Z3. Models to be compared in the Work 1 triage evaluation include `GLM-5.3-Flash`, `DeepSeek-V4.1-Flash-1017`, and Gemini. The plan is to include Grok as one of those comparison models.
 
 ## Links
 
@@ -47,7 +47,7 @@ Python, JSON / JSONL, SQLite, Nuclei, ZAP, Playwright (Work 1 v2 and the Work 2 
 - LinkedIn: [haruna-nishiwaki-70088233](https://www.linkedin.com/in/haruna-nishiwaki-70088233)
 - GitHub profile: [github.com/nhnmomonga](https://github.com/nhnmomonga)
 
-The evaluation code for the three works is not public yet.
+Results and code will be published as they are ready.
 
 ## This landing page
 
@@ -57,7 +57,5 @@ The evaluation code for the three works is not public yet.
 - Use the **EN / 日本語** toggle in the header, or open the page with `?lang=ja` (or `?lang=en`).
 - The chosen language is remembered in `localStorage`.
 - The HTML `lang` attribute follows the active language.
-
-The evaluation code, demo, and measured reports for the three works are not public yet.
 
 Do not treat the preview PNG files as part of the published site.
