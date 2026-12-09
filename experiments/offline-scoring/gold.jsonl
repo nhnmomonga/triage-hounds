@@ -1,0 +1,10 @@
+{"id": "synthetic-001", "severity": "high", "label": "action", "case": "架空の顧客記録の扱いが、台帳の公開範囲ルールに反すると担当者が確認した。", "rationale": "根拠が揃い、修正が必要。"}
+{"id": "synthetic-002", "severity": "critical", "label": "action", "case": "架空の最重要保管データについて、必須の保護項目が未達であると独立した二つの審査記録が一致した。", "rationale": "重大な保護要件違反の証拠が確定しており、対応が必要。"}
+{"id": "synthetic-003", "severity": "high", "label": "action", "case": "架空の重要データの保管手順で、必須の承認が抜けていたと最終審査記録が確認した。", "rationale": "重大な手続き不備は確認済み。疑似回答が人に戻しても、正解は要対応。"}
+{"id": "synthetic-004", "severity": "medium", "label": "action", "case": "架空の出力レポートに、社内規程で必須の注意書きがないと確認した。", "rationale": "適用される規程があり、欠落を確認した。"}
+{"id": "synthetic-005", "severity": "medium", "label": "action", "case": "架空の廃棄記録が承認済みの保存期間を過ぎて残っていることを台帳で確認した。", "rationale": "対象と期限が確定しており、修正が必要。"}
+{"id": "synthetic-006", "severity": "low", "label": "action", "case": "架空の非機密テンプレートの表示に、必須ラベルが一つ抜けていた。", "rationale": "影響は小さいが、必須表示の欠落は確認済み。"}
+{"id": "synthetic-007", "severity": "high", "label": "false_positive", "case": "架空の重大警告は、台帳で本番と明確に区別されたダミー記録だけを対象にしていた。規程はこのダミー記録に適用されない。", "rationale": "警告の重大度ではなく、規程の適用外である証拠で誤検知と判断。"}
+{"id": "synthetic-008", "severity": "medium", "label": "false_positive", "case": "架空の報告では承認がないとされたが、同一案件の確定台帳に有効な承認があった。", "rationale": "指摘の前提が同じ案件の確定記録で否定された。"}
+{"id": "synthetic-009", "severity": "unknown", "label": "needs_review", "case": "架空の報告で承認記録が見当たらないが、台帳の一部が未取得で承認の有無を判別できない。", "rationale": "証拠が足りないことは誤検知の証明ではない。残りの台帳を人が確認する。"}
+{"id": "synthetic-010", "severity": "low", "label": "false_positive", "case": "架空のコントロール表の必須項目が空白とされたが、報告が旧版を参照していた。現行の確定版では記載済み。", "rationale": "参照した版の誤りが判明し、現行版で指摘が否定された。"}
