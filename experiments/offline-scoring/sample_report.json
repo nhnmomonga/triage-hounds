@@ -1,0 +1,88 @@
+{
+  "critical_miss_rate": {
+    "count": 1,
+    "total": 3,
+    "rate": 0.3333333333333333
+  },
+  "critical_miss_ids": [
+    "synthetic-002"
+  ],
+  "serious_referred_to_human": {
+    "count": 1,
+    "total": 3,
+    "rate": 0.3333333333333333
+  },
+  "serious_referral_ids": [
+    "synthetic-003"
+  ],
+  "agreement": {
+    "count": 8,
+    "total": 10,
+    "rate": 0.8
+  },
+  "referral_rate": {
+    "count": 2,
+    "total": 10,
+    "rate": 0.2
+  },
+  "accuracy_on_not_referred": {
+    "count": 7,
+    "total": 8,
+    "rate": 0.875
+  },
+  "confusion_matrix_gold_rows_prediction_columns": {
+    "action": {
+      "action": 4,
+      "false_positive": 1,
+      "needs_review": 1
+    },
+    "false_positive": {
+      "action": 0,
+      "false_positive": 3,
+      "needs_review": 0
+    },
+    "needs_review": {
+      "action": 0,
+      "false_positive": 0,
+      "needs_review": 1
+    }
+  },
+  "per_class": {
+    "action": {
+      "precision": {
+        "count": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "recall": {
+        "count": 4,
+        "total": 6,
+        "rate": 0.6666666666666666
+      }
+    },
+    "false_positive": {
+      "precision": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75
+      },
+      "recall": {
+        "count": 3,
+        "total": 3,
+        "rate": 1.0
+      }
+    },
+    "needs_review": {
+      "precision": {
+        "count": 1,
+        "total": 2,
+        "rate": 0.5
+      },
+      "recall": {
+        "count": 1,
+        "total": 1,
+        "rate": 1.0
+      }
+    }
+  }
+}
